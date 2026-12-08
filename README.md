@@ -84,6 +84,15 @@ Source revisions, archive hashes and build profiles are recorded under
 device inventories, downloaded binaries and local investigation journals are
 excluded from this repository; headset firmware must be supplied locally.
 
+## License
+
+Reframed VR’s original userspace tools, build scripts and documentation are
+licensed under the [Mozilla Public License 2.0](LICENSE), unless otherwise
+noted. This does not relicense kernel code or patches, third-party code or
+assets, or material used with separate permission. Those retain their existing
+licenses and notices. This license does not grant rights to redistribute
+proprietary firmware or runtimes.
+
 ## Credits
 
 Reframed VR builds on [Armada](https://github.com/armada-os/armada) and
