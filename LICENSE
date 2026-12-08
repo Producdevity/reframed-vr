@@ -1,3 +1,16 @@
+Reframed VR license scope
+
+The MPL 2.0 text below applies only to Reframed VR's original userspace
+tools, build scripts and documentation, unless otherwise noted. It does
+not relicense kernel code or patches, third-party code or assets, or
+material used with separate permission. Those retain their existing
+licenses and notices. No rights to redistribute proprietary firmware
+or runtimes are granted here.
+
+See the License section in README.md.
+
+---
+
 Mozilla Public License Version 2.0
 ==================================
 
